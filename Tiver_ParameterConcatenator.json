@@ -1,0 +1,9 @@
+{
+  "patchinfo": [
+    {
+      "version": "1.0.0.0",
+      "features": ["Выход ParameterConcatenator"],
+      "fixes": []
+    }
+  ]
+}
